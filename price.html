@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Стоимость — Lumen</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">✳ lumen</a>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="rooms.html">Залы</a>
+        <a href="price.html" aria-current="page">Стоимость</a>
+        <a href="book.html">Бронирование</a>
+        <a href="contacts.html">Контакты</a>
+    </nav>
+  </header>
+  <main>
+    <section class="split">
+      <div>
+        <h1>Стоимость</h1>
+        <p>Стойки, два источника света и бумажный фон входят в цену. Минимальное время аренды — один час.</p>
+        <img src="img/1.jpg" alt="Фотостудия Lumen">
+      </div>
+      <div class="panel">
+        <form action="book.html" id="price">
+        <label>Зал<select name="room"><option value="0" data-price="1500">Лофт · 1500 ₽/ч</option><option value="1" data-price="1800">Тепло · 1800 ₽/ч</option><option value="2" data-price="2100">Графит · 2100 ₽/ч</option></select></label>
+        <label>Часов<input required type="number" min="1" max="12" value="2" name="hours"></label>
+        <output aria-live="polite"></output>
+        <button>К бронированию　→</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer><span>© Lumen, 2026 · Учебный проект</span><a href="contacts.html">Связаться со студией ↗</a></footer>
+</body>
+</html>

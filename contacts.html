@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты — Lumen</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">✳ lumen</a>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="rooms.html">Залы</a>
+        <a href="price.html">Стоимость</a>
+        <a href="book.html">Бронирование</a>
+        <a href="contacts.html" aria-current="page">Контакты</a>
+    </nav>
+  </header>
+  <main>
+    <section class="split">
+      <div>
+        <h1>Контакты</h1>
+        <p>Екатеринбург, ул. Светлая, 8 · 2 этаж<br>Ежедневно с 09:00 до 21:00<br>hello@lumen.example</p>
+        <img src="img/3.jpg" alt="Фотостудия Lumen">
+      </div>
+      <div class="panel">
+        <form id="contacts" method="post">
+        <h2>Задать вопрос</h2>
+        <label>Имя<input name="client" required minlength="2" maxlength="60" placeholder="Ваше имя"></label>
+        <label>Электронная почта<input type="email" name="email" required placeholder="name@example.com"></label>
+        <label>Вопрос<textarea name="question" required minlength="5" maxlength="500" rows="4"></textarea></label>
+        <button>Показать обращение　↗</button>
+        </form>
+        <section hidden role="status"></section>
+      </div>
+    </section>
+  </main>
+  <footer><span>© Lumen, 2026 · Учебный проект</span><a href="contacts.html">Связаться со студией ↗</a></footer>
+</body>
+</html>

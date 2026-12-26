@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Бронирование — Lumen</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">✳ lumen</a>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="rooms.html">Залы</a>
+        <a href="price.html">Стоимость</a>
+        <a href="book.html" aria-current="page">Бронирование</a>
+        <a href="contacts.html">Контакты</a>
+    </nav>
+  </header>
+  <main>
+    <section class="split">
+      <div>
+        <h1>Бронирование</h1>
+        <p>Работаем с 09:00 до 21:00. Выберите время по Екатеринбургу. Учебная заявка остаётся в браузере.</p>
+        <img src="img/0.jpg" alt="Фотостудия Lumen">
+      </div>
+      <div class="panel">
+        <form id="book" method="post">
+        <label>Зал<select name="room"><option value="0" data-price="1500">Лофт · 1500 ₽/ч</option><option value="1" data-price="1800">Тепло · 1800 ₽/ч</option><option value="2" data-price="2100">Графит · 2100 ₽/ч</option></select></label>
+        <label>Часов<input required type="number" min="1" max="12" value="2" name="hours"></label>
+        <label>Дата<input type="date" name="date" required></label>
+        <label>Начало<input type="time" name="start" min="09:00" max="20:00" required></label>
+        <label>Имя<input name="client" required minlength="2" maxlength="60" placeholder="Ваше имя"></label>
+        <label>Телефон<input type="tel" name="phone" placeholder="+7 999 123-45-67" required maxlength="20"></label>
+        <output aria-live="polite"></output>
+        <button>Проверить заявку　↗</button>
+        </form>
+        <section hidden role="status"></section>
+      </div>
+    </section>
+  </main>
+  <footer><span>© Lumen, 2026 · Учебный проект</span><a href="contacts.html">Связаться со студией ↗</a></footer>
+</body>
+</html>
